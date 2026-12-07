@@ -1,10 +1,6 @@
 {
- "version": "2.4.5",
+ "version": "2.4.6",
  "motor_minimo": "2.4.3",
- "archivo": "receta-2.4.5.json",
- "sha256": "37c82e1d582a0a45cc856f372fe5c221e0292cd80b64ab7484414c61f2df6ff8",
- "novedades": [
-  "The modules sidebar is gone: the diagram comes ready from the simulator.",
-  "Old updates are now deleted instead of piling up on your disk."
- ]
+ "archivo": "receta-2.4.6.json",
+ "sha256": "6e41cdc07494f25a50429d5b40baffeecaa5b60a10f9072981c17dbf8b01572d"
 }
