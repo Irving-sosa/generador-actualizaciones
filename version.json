@@ -1,11 +1,9 @@
 {
- "version": "2.4.2",
- "motor_minimo": "2.4.0",
- "archivo": "receta-2.4.2.json",
- "sha256": "e5d670519305e7343fbc23197cb57cdf4f9270ade1be77fe99c99d17480d8908",
+ "version": "2.4.3",
+ "motor_minimo": "2.4.3",
+ "archivo": "receta-2.4.3.json",
+ "sha256": "8156fc01e6bbb06b6a3d074eb3e8fb4f21bdd0f1fdddcb1c419dbf80240ae7d6",
  "novedades": [
-  "The report date can now be edited on the cover.",
-  "Mill gas streams now show Am³/h next to Nm³/h.",
-  "Labels inside a mirrored module are no longer reversed."
+  "Fixes a crash after installing an update on Windows."
  ]
 }
