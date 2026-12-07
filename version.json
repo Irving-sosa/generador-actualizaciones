@@ -1,10 +1,11 @@
 {
- "version": "2.4.1",
+ "version": "2.4.2",
  "motor_minimo": "2.4.0",
- "archivo": "receta-2.4.1.json",
- "sha256": "8c2a1f6301aa49e84871968c67294f3a6cde9fe72a7844d4f06d17bd39f3a8e3",
+ "archivo": "receta-2.4.2.json",
+ "sha256": "e5d670519305e7343fbc23197cb57cdf4f9270ade1be77fe99c99d17480d8908",
  "novedades": [
-  "The generator now updates itself. No more folders to download.",
-  "You decide when to install: your work is never interrupted."
+  "The report date can now be edited on the cover.",
+  "Mill gas streams now show Am³/h next to Nm³/h.",
+  "Labels inside a mirrored module are no longer reversed."
  ]
 }
