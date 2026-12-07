@@ -1,6 +1,6 @@
 {
- "version": "2.4.6",
+ "version": "2.4.7",
  "motor_minimo": "2.4.3",
- "archivo": "receta-2.4.6.json",
- "sha256": "6e41cdc07494f25a50429d5b40baffeecaa5b60a10f9072981c17dbf8b01572d"
+ "archivo": "receta-2.4.7.json",
+ "sha256": "a6d24f5a3c326f355adbf9fbf2466c3afb26fff044e2d76e714e91b9260e3725"
 }
