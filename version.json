@@ -1,9 +1,10 @@
 {
- "version": "2.4.3",
+ "version": "2.4.4",
  "motor_minimo": "2.4.3",
- "archivo": "receta-2.4.3.json",
- "sha256": "8156fc01e6bbb06b6a3d074eb3e8fb4f21bdd0f1fdddcb1c419dbf80240ae7d6",
+ "archivo": "receta-2.4.4.json",
+ "sha256": "d6e5011da9d39543366b4641f26290d1822922bba2f006806f90c358dab773b3",
  "novedades": [
-  "Fixes a crash after installing an update on Windows."
+  "The modules sidebar is gone when the diagram comes ready from the simulator.",
+  "Old updates are now deleted instead of piling up on your disk."
  ]
 }
