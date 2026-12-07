@@ -1,0 +1,10 @@
+{
+ "version": "2.4.0",
+ "motor_minimo": "2.4.0",
+ "archivo": "receta-2.4.0.json",
+ "sha256": "b4eaf447d39bf66d63cb87d2d52c3e77aaae2ae5c4fb189848c37b6609aa15fd",
+ "novedades": [
+  "The generator now updates itself. No more folders to download.",
+  "You decide when to install: your work is never interrupted."
+ ]
+}
